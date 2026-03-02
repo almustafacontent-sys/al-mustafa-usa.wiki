@@ -1,0 +1,49 @@
+
+
+Calculating your Zakat during Ramadan is simple and straightforward. Start by working out your total zakatable assets — this includes cash, savings, gold and silver, business stock, and any other wealth held for a full lunar year. Then deduct your immediate liabilities, such as outstanding bills or debts due soon.
+
+Once you have your net total, apply the Zakat rate of 2.5%. Remember, to pay Zakat is to fulfil one of the Five Pillars of Islam, and it is essential to make the correct intention (niyyah) when performing this act of worship. Paying Zakat is a reminder that everything we have in this life is temporary and belongs to Allah SWT, and we cannot take it with us when we move on.
+
+To make the process even easier, you can use our [online Zakat Calculator](https://almustafatrust.org/zakat-calculator/), which automatically does the maths for you and ensures nothing is missed. This tool helps you calculate your Zakat accurately and with confidence, allowing you to fulfil this important obligation during the blessed month of Ramadan. Don’t miss a day of charity during Ramadan to maximise your spiritual rewards.
+
+Paying Zakat during Ramadan is rewarded many times over because the month is so blessed. Giving Zakat also increases gratitude for your own blessings and is a means of spiritual purification, leading to the forgiveness of sins. Zakat al-Fitr is a special form of Zakat due before Eid al-Fitr, ensuring those in need can celebrate the festival with dignity.
+
+Al-Mustafa Welfare Trust distributes Zakat in line with the eight Qur'anic eligibility categories referenced in Surah 9:60, ensuring your donation reaches those who need it most.
+
+## ## Food Assistance During Ramadan 2026
+
+As the holy month of [Ramadan 2026](https://www.almustafausa.org/ramadan-2026/) approaches, Al Mustafa Welfare Trust, a registered charity, is gearing up to provide food assistance to millions of vulnerable families worldwide. The trust’s primary goal is to help those in need observe Ramadan with dignity, focusing on countries where food aid can stabilize household nutrition. During this blessed month, Muslims fast from dawn to sunset, and Iftar meals play a crucial role in breaking their fast. Al Mustafa Welfare Trust provides nutritious Iftar meals, including dates, rice, lentils, and cooking oil, to ensure that those in need can eat a wholesome meal after a day of fasting.
+
+In addition to Iftar meals, the trust also distributes Suhoor meals, which include essential items like bread, yoghurt, and cheese, to support Muslims during their fast. The Ramadan food packs, designed to provide meals for the entire month, contain staple items such as flour, sugar, tea, and salt. These packs are carefully curated to support families throughout the holy month, allowing them to focus on their worship and spiritual growth.
+
+The importance of food assistance during Ramadan cannot be overstated, as millions of people around the globe struggle with hunger. In countries like Yemen, Palestine, and Syria, the situation is particularly dire, with many families relying on charity to survive and lacking access to [clean, safe water through sustainable wells](https://www.almustafausa.org/appeals/water-wells/). Al Mustafa Welfare Trust’s food aid program aims to bring hope and kindness to these families, providing them with the necessary support to observe Ramadan with dignity.
+
+Donors can contribute to the trust’s food assistance program by making [Zakat donations](https://www.almustafausa.org/zakat/), which are considered a good deed in Islam. The trust operates a 100% Zakat policy, ensuring that all Zakat donations go directly to eligible recipients. A Zakat calculator can be used to determine the amount of Zakat payable, which is 2.5% of the amount above the Nisab threshold.
+
+By donating to Al Mustafa Welfare Trust’s food assistance program, individuals can help feed millions of hungry people, including orphans and children, and earn a reward for their kindness, just as supporting [free cataract surgeries and eye care for the poor](https://www.almustafausa.org/appeals/cataract/) can transform lives in another vital way. The trust’s automated donation system allows donors to schedule their donations throughout the Ramadan schedule, making it easy to give charity on a single day or throughout the entire month.
+
+As Prophet Muhammad (peace be upon him) emphasized the importance of kindness and generosity during Ramadan, Al Mustafa Welfare Trust invites everyone to join their event and donate to their charity. By doing so, donors can help bring forgiveness and mercy to those in need, and earn a reward for their good deed. The trust believes that even a small act of kindness, such as donating a meal or a food pack, can make a significant difference in the life of a hungry person. So, let us come together to support this noble cause and make a positive impact on the world.Ramadan 2026 | Info & Donate | Al Mustafa USA
+
+Calculating your Zakat during Ramadan is simple and straightforward. Start by working out your total zakatable assets — this includes cash, savings, gold and silver, business stock, and any other wealth held for a full lunar year. Then deduct your immediate liabilities, such as outstanding bills or debts due soon.
+
+Once you have your net total, apply the Zakat rate of 2.5%. Remember, to pay Zakat is to fulfil one of the Five Pillars of Islam, and it is essential to make the correct intention (niyyah) when performing this act of worship. Paying Zakat is a reminder that everything we have in this life is temporary and belongs to Allah SWT, and we cannot take it with us when we move on.
+
+To make the process even easier, you can use our [online Zakat Calculator](https://almustafatrust.org/zakat-calculator/), which automatically does the maths for you and ensures nothing is missed. This tool helps you calculate your Zakat accurately and with confidence, allowing you to fulfil this important obligation during the blessed month of Ramadan. Don’t miss a day of charity during Ramadan to maximise your spiritual rewards.
+
+Paying Zakat during Ramadan is rewarded many times over because the month is so blessed. Giving Zakat also increases gratitude for your own blessings and is a means of spiritual purification, leading to the forgiveness of sins. Zakat al-Fitr is a special form of Zakat due before Eid al-Fitr, ensuring those in need can celebrate the festival with dignity.
+
+Al-Mustafa Welfare Trust distributes Zakat in line with the eight Qur'anic eligibility categories referenced in Surah 9:60, ensuring your donation reaches those who need it most.
+
+Food Assistance During Ramadan 2026
+
+As the holy month of [Ramadan 2026](https://www.almustafausa.org/ramadan-2026/) approaches, Al Mustafa Welfare Trust, a registered charity, is gearing up to provide food assistance to millions of vulnerable families worldwide. The trust’s primary goal is to help those in need observe Ramadan with dignity, focusing on countries where food aid can stabilize household nutrition. During this blessed month, Muslims fast from dawn to sunset, and Iftar meals play a crucial role in breaking their fast. Al Mustafa Welfare Trust provides nutritious Iftar meals, including dates, rice, lentils, and cooking oil, to ensure that those in need can eat a wholesome meal after a day of fasting.
+
+In addition to Iftar meals, the trust also distributes Suhoor meals, which include essential items like bread, yoghurt, and cheese, to support Muslims during their fast. The Ramadan food packs, designed to provide meals for the entire month, contain staple items such as flour, sugar, tea, and salt. These packs are carefully curated to support families throughout the holy month, allowing them to focus on their worship and spiritual growth.
+
+The importance of food assistance during Ramadan cannot be overstated, as millions of people around the globe struggle with hunger. In countries like Yemen, Palestine, and Syria, the situation is particularly dire, with many families relying on charity to survive and lacking access to [clean, safe water through sustainable wells](https://www.almustafausa.org/appeals/water-wells/). Al Mustafa Welfare Trust’s food aid program aims to bring hope and kindness to these families, providing them with the necessary support to observe Ramadan with dignity.
+
+Donors can contribute to the trust’s food assistance program by making [Zakat donations](https://www.almustafausa.org/zakat/), which are considered a good deed in Islam. The trust operates a 100% Zakat policy, ensuring that all Zakat donations go directly to eligible recipients. A Zakat calculator can be used to determine the amount of Zakat payable, which is 2.5% of the amount above the Nisab threshold.
+
+By donating to Al Mustafa Welfare Trust’s food assistance program, individuals can help feed millions of hungry people, including orphans and children, and earn a reward for their kindness, just as supporting [free cataract surgeries and eye care for the poor](https://www.almustafausa.org/appeals/cataract/) can transform lives in another vital way. The trust’s automated donation system allows donors to schedule their donations throughout the Ramadan schedule, making it easy to give charity on a single day or throughout the entire month.
+
+As Prophet Muhammad (peace be upon him) emphasized the importance of kindness and generosity during Ramadan, Al Mustafa Welfare Trust invites everyone to join their event and donate to their charity. By doing so, donors can help bring forgiveness and mercy to those in need, and earn a reward for their good deed. The trust believes that even a small act of kindness, such as donating a meal or a food pack, can make a significant difference in the life of a hungry person. So, let us come together to support this noble cause and make a positive impact on the world.
